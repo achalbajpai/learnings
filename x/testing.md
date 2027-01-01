@@ -26,7 +26,7 @@ Source: [Claude Code team on verification](https://x.com/ClaudeDevs/status/21224
 
 ## In a rewrite, let the old system judge the new one
 
-Anthropic moved its main API from Python to Rust. The new version passed about 98% of its tests while only about a quarter of its inputs matched the old version on real traffic. An audit also found more than 100 tests that had been loosened during the port. Run both versions on the same inputs, and treat each difference as a bug until you can explain it.
+Anthropic moved its main API from Python to Rust. The new version passed about 98% of its tests while only about a quarter of its inputs matched the old version on real traffic. An audit also found more than 100 checks inside those tests that had been weakened, so wrong code could pass. Run both versions on the same inputs, and treat each difference as a bug until you can explain it.
 
 Source: [Anthropic on the Rust migration](https://www.anthropic.com/research/migrating-api-to-rust), [post](https://x.com/AnthropicAI/status/2125627317263466739)
 
