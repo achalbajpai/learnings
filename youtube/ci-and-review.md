@@ -11,3 +11,9 @@ Source: [Lauren Tan, "All Code Is Slop (Except Mine)"](https://www.youtube.com/w
 An AI reviewer finds something new each time you run it. The coding agent then obeys every comment, and the code fills up with checks nobody needed. Decide on a number of rounds before you start. Tell the reviewer which kinds of bugs to look for, using ones you have had before, and which comments to leave out.
 
 Source: [Daksh Gupta, "How to Build an AI Code Review Agent"](https://www.youtube.com/watch?v=4UtrRVtUN_g&t=235s)
+
+## Make a check pass or fail, never warn
+
+A lint warning that doesn't fail the build gets ignored, by people and even more by agents. Thousands of suggestions also fill the agent's context. Julius Marminge, who leads T3 Code, either allows a pattern or blocks it, with nothing in between. When you catch yourself writing the same review comment again, turn it into a check that runs on every pull request.
+
+Source: [Julius Marminge, "Code Is Cheap, Attention Isn't"](https://www.youtube.com/watch?v=fJNLcpE52qg&t=600s)

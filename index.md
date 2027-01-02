@@ -15,6 +15,9 @@
 | [Plan more when a mistake would be hard to undo](youtube/working-with-agents.md#plan-more-when-a-mistake-would-be-hard-to-undo) | Working with coding agents | | [Dex Horthy](https://www.youtube.com/watch?v=-NFMsM2y0Vk) |
 | [Ask for a short summary before the final checks](youtube/working-with-agents.md#ask-for-a-short-summary-before-the-final-checks) | Working with coding agents | | [Armin Ronacher](https://www.youtube.com/watch?v=JNexz3Tbiu8&t=600s) |
 | [An agent can edit a video by editing its transcript](youtube/working-with-agents.md#an-agent-can-edit-a-video-by-editing-its-transcript) | Working with coding agents | | [Simran Sachdeva](https://www.youtube.com/watch?v=ccJkTPjjZ5s) |
+| [Let plain code run a pipeline of agents](youtube/working-with-agents.md#let-plain-code-run-a-pipeline-of-agents) | Working with coding agents | | [Julius Marminge](https://www.youtube.com/watch?v=fJNLcpE52qg&t=1250s) |
+| [Label every pull request from one long agent run](youtube/working-with-agents.md#label-every-pull-request-from-one-long-agent-run) | Working with coding agents | | [Theo](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1170s) |
+| [Ask an agent to read your old agent sessions](youtube/working-with-agents.md#ask-an-agent-to-read-your-old-agent-sessions) | Working with coding agents | | [Theo](https://www.youtube.com/watch?v=vndWIXZtD1A&t=2020s) |
 | [Test what the user sees](x/testing.md#test-what-the-user-sees) | Testing and verification | [Daniel Moka](https://x.com/dmokafa/status/2114977298122244116) | |
 | [Write the failing test before you fix the bug](x/testing.md#write-the-failing-test-before-you-fix-the-bug) | Testing and verification | [Daniel Moka](https://x.com/dmokafa/status/2114977298122244116) | |
 | [Break your code to find out if your tests work](x/testing.md#break-your-code-to-find-out-if-your-tests-work) | Testing and verification | [Lauren Tan](https://x.com/poteto/status/2130046873268334977) | |
@@ -40,6 +43,7 @@
 | [Don't merge a change you can't explain](x/ci-and-review.md#dont-merge-a-change-you-cant-explain) | CI and code review | [Prayag](https://x.com/Prayag12B/status/2122350982705119490) | |
 | [Ask for a video of the feature working](youtube/ci-and-review.md#ask-for-a-video-of-the-feature-working) | CI and code review | | [Lauren Tan](https://www.youtube.com/watch?v=O_zcc6Xl12g&t=588s) |
 | [Set a limit on AI review rounds](youtube/ci-and-review.md#set-a-limit-on-ai-review-rounds) | CI and code review | | [Daksh Gupta](https://www.youtube.com/watch?v=4UtrRVtUN_g&t=235s) |
+| [Make a check pass or fail, never warn](youtube/ci-and-review.md#make-a-check-pass-or-fail-never-warn) | CI and code review | | [Julius Marminge](https://www.youtube.com/watch?v=fJNLcpE52qg&t=600s) |
 | ["It can do this" and "I can rely on it" are different numbers](x/evals-and-models.md#it-can-do-this-and-i-can-rely-on-it-are-different-numbers) | Evals and choosing models | [Vercel](https://x.com/vercel/status/2122397118426181962) | |
 | [Build your eval from work you already merged](x/evals-and-models.md#build-your-eval-from-work-you-already-merged) | Evals and choosing models | [Uber Engineering](https://x.com/UberEng/status/2133247173173408237) | |
 | [Compare the cost of a finished task, not the price of a token](x/evals-and-models.md#compare-the-cost-of-a-finished-task-not-the-price-of-a-token) | Evals and choosing models | [Uber Engineering](https://x.com/UberEng/status/2133247173173408237) | |
@@ -79,6 +83,12 @@
 | [Last year's best fund is rarely next year's](youtube/money.md#last-years-best-fund-is-rarely-next-years) | Money basics | | [Zero1 by Zerodha](https://www.youtube.com/watch?v=_LKImUF17os&t=590s) |
 | [Your spending decides when you can stop working](youtube/money.md#your-spending-decides-when-you-can-stop-working) | Money basics | | [Udayan Adhye](https://www.youtube.com/watch?v=E-Odw_UVEmc&t=400s) |
 | [Don't pay a stock expert who messages you first](youtube/money.md#dont-pay-a-stock-expert-who-messages-you-first) | Money basics | | [The Bonus](https://www.youtube.com/watch?v=9GRrwgL7Rzo) |
+| [Raise how much you invest before you hunt for a better fund](youtube/money.md#raise-how-much-you-invest-before-you-hunt-for-a-better-fund) | Money basics | | [Udayan Adhye](https://www.youtube.com/watch?v=OgFJuPuZwT8&t=560s) |
+| [Buy health insurance in your own name while you're healthy](youtube/money.md#buy-health-insurance-in-your-own-name-while-youre-healthy) | Money basics | | [Udayan Adhye](https://www.youtube.com/watch?v=OgFJuPuZwT8&t=125s) |
+| [Let your spending rise slower than your income](youtube/money.md#let-your-spending-rise-slower-than-your-income) | Money basics | | [Behind the Numbers by ClearTax](https://www.youtube.com/watch?v=5R-xbbxZrec&t=150s) |
+| [Move a goal's money somewhere safer as the date gets close](youtube/money.md#move-a-goals-money-somewhere-safer-as-the-date-gets-close) | Money basics | | [Mutual Funds with Groww](https://www.youtube.com/watch?v=ZIaY427bP_w&t=769s) |
+| [Use the yearly tax-free gain on long-term equity](youtube/money.md#use-the-yearly-tax-free-gain-on-long-term-equity) | Money basics | | [Mutual Funds with Groww](https://www.youtube.com/watch?v=ZIaY427bP_w&t=1142s) |
+| [Write down every investment and tell your family](youtube/money.md#write-down-every-investment-and-tell-your-family) | Money basics | | [Mutual Funds with Groww](https://www.youtube.com/watch?v=ZIaY427bP_w&t=1074s) |
 | [Measure before, during, and after when you test something on yourself](youtube/health.md#measure-before-during-and-after-when-you-test-something-on-yourself) | Health and training | | [Jeff Nippard](https://www.youtube.com/watch?v=UCUSDXJLTEM) |
 | [Five grams of creatine a day is enough for most people](youtube/health.md#five-grams-of-creatine-a-day-is-enough-for-most-people) | Health and training | | [Jeremy Ethier](https://www.youtube.com/watch?v=rbJtGWlb06I) |
 | [Do both strength and cardio each week](youtube/health.md#do-both-strength-and-cardio-each-week) | Health and training | | [Siim Land](https://www.youtube.com/watch?v=KWyc_Pyo9NQ) |

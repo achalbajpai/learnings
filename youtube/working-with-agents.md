@@ -35,3 +35,21 @@ Source: [Armin Ronacher, "Build the Workshop Before the Software Factory"](https
 A speech-to-text tool writes down each word with its time. The agent deletes pauses, "um", and failed takes from the text, and a script cuts the video to match. Simran Sachdeva shares free Claude Code skills for this step and for cleaning the audio. You still have to decide which parts are worth keeping.
 
 Source: [Simran Sachdeva, "how to edit your videos with claude"](https://www.youtube.com/watch?v=ccJkTPjjZ5s)
+
+## Let plain code run a pipeline of agents
+
+Julius Marminge first let one agent hand out work to other agents. It sometimes skipped verification steps, and it forgot pull requests it had opened, so nobody reviewed or merged them. He replaced it with ordinary code that runs the same steps in the same order every time and picks up where it stopped after a crash. Agents still do each step.
+
+Source: [Julius Marminge, "Code Is Cheap, Attention Isn't"](https://www.youtube.com/watch?v=fJNLcpE52qg&t=1250s)
+
+## Label every pull request from one long agent run
+
+When an agent will open many pull requests on its own, ask it to put the same short tag in every title. Theo used "NBR" for a run that was told to cut the data his app sends by half. If the run goes badly, you can find all of them and close them at once.
+
+Source: [Theo, "How I'm Using My 2x Claude Usage Bonus"](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1170s)
+
+## Ask an agent to read your old agent sessions
+
+Claude Code and Codex keep your past sessions on disk, for 30 days by default. Ask an agent to go through them and list where agents were slow or got stuck for silly reasons. Those cases show what to fix in your setup, and you can turn them into tests for your instructions and tools. Raise the history limit first if you want more than a month.
+
+Source: [Theo, "How I'm Using My 2x Claude Usage Bonus"](https://www.youtube.com/watch?v=vndWIXZtD1A&t=2020s)
